@@ -23,7 +23,7 @@ Passionate about data science, machine learning, and computational physics.
 ---
 
 ## Skills
-- **Program** (Panda, C++)
+- **Program** (Python, C++)
 - **Machine Learning & Deep Learning** (TensorFlow, PyTorch, Scikit-learn)
 - **Physics Simulations** ( Monte Carlo, N-Body)
 - **Web Development** (FastAPI, HTML/CSS/JavaScript, MySQl; NEO4j)
