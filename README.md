@@ -9,7 +9,7 @@
 # Janmajay Kumar
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=720&lines=Physicist+who+builds+research+software;Neural+operators+%E2%80%A2+PyTorch+%E2%80%A2+HPC;Simulation%2C+measurement+data%2C+and+the+pipelines+around+them" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=800&lines=Physicist+who+builds+research+software;Neural+operators+%E2%80%A2+PyTorch+%E2%80%A2+HPC;Simulation%2C+measurement+data%2C+reproducible+pipelines" alt="Typing SVG" />
 </a>
 
 <br/>
