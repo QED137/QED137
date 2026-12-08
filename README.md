@@ -96,7 +96,7 @@ I also published the **failure** of the naive physics-informed approach — 25�
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![HDF5](https://img.shields.io/badge/-HDF5-555?style=flat-square)
 
-[`→ repository`](https://github.com/QED137/neuralFRG)
+[`→ repository`](https://github.com/QED137/PINN-electroweak/tree/main/neuralfrag_V.0.2)
 
 </td>
 <td width="50%" valign="top">
